@@ -1,0 +1,91 @@
+[
+    {
+        "id": "default",
+        "name": "No Template (Empty Column)",
+        "timers": []
+    },
+    {
+        "id": "gaming-session",
+        "name": "Gaming Session",
+        "timers": [
+            {
+                "label": "Game Start",
+                "durationMinutes": 0.5,
+                "backgroundColor": "#7DB46C"
+            },
+            {
+                "label": "Break Time",
+                "durationMinutes": 15,
+                "backgroundColor": "#D4A082"
+            },
+            {
+                "label": "Session End",
+                "durationMinutes": 60,
+                "backgroundColor": "#C98A9F"
+            }
+        ]
+    },
+    {
+        "id": "pomodoro",
+        "name": "Pomodoro Technique",
+        "timers": [
+            {
+                "label": "Work Session",
+                "durationMinutes": 25,
+                "backgroundColor": "#6B9BD1"
+            },
+            {
+                "label": "Short Break",
+                "durationMinutes": 5,
+                "backgroundColor": "#8DBF7D"
+            },
+            {
+                "label": "Long Break",
+                "durationMinutes": 15,
+                "backgroundColor": "#DEB296"
+            }
+        ]
+    },
+    {
+        "id": "cooking",
+        "name": "Cooking Timers",
+        "timers": [
+            {
+                "label": "Preheat Oven",
+                "durationMinutes": 10,
+                "backgroundColor": "#7CB5AF"
+            },
+            {
+                "label": "Baking Time",
+                "durationMinutes": 30,
+                "backgroundColor": "#D4A082"
+            },
+            {
+                "label": "Resting Time",
+                "durationMinutes": 5,
+                "backgroundColor": "#9DB498"
+            }
+        ]
+    },
+    {
+        "id": "exercise",
+        "name": "Exercise Routine",
+        "timers": [
+            {
+                "label": "Warm Up",
+                "durationMinutes": 5,
+                "backgroundColor": "#7FA8D4"
+            },
+            {
+                "label": "Workout",
+                "durationMinutes": 30,
+                "backgroundColor": "#D399AB"
+            },
+            {
+                "label": "Cool Down",
+                "durationMinutes": 5,
+                "backgroundColor": "#A0CE92"
+            }
+        ]
+    }
+]
